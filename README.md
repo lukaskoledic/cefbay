@@ -1,11 +1,11 @@
 # CEF Bay
 
-![GitHub stars](https://shields.io/github/stars/lukaskoledic/A320-251N?style=for-the-badge)
-![GitHub issues](https://shields.io/github/issues/lukaskoledic/A320-251N?style=for-the-badge)
-![GitHub pull requests](https://shields.io/github/issues-pr/lukaskoledic/A320-251N?style=for-the-badge)
-![Last commit](https://shields.io/github/last-commit/lukaskoledic/A320-251N?style=for-the-badge)
-![Contributors](https://shields.io/github/contributors/lukaskoledic/A320-251N?style=for-the-badge)
-![License](https://shields.io/github/license/lukaskoledic/A320-251N?style=for-the-badge)
+![GitHub stars](https://shields.io)
+![GitHub issues](https://shields.io)
+![GitHub pull requests](https://shields.io)
+![Last commit](https://shields.io)
+![Contributors](https://shields.io)
+![License](https://shields.io)
 
 A reusable X-Plane EFB starter built with the XPLM 4.4 avionics browser API, C++, React, and TypeScript. It separates the plugin and frontend from any one aircraft so the same starting point can be adapted to other aircraft projects.
 
